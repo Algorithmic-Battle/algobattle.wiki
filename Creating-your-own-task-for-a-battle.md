@@ -105,7 +105,7 @@ is converted to
 ```
 parse_solution(self, raw_solution: any, instance_size: int) -> any
 ```
-Similarly to the `parser.parse_instance` method, the `parser.parse_solution` method is responsible for discarding syntactically wrong lines from a given solution. The common checks for the solution are similar to those of the `parse_instance`.
+Similarly to the `parser.parse_instance` method, the `parser.parse_solution` method is responsible for discarding syntactically wrong lines from a given solution. The common checks for the solution are similar to those of the `parser.parse_instance` method.
 
 An example could look like the following
 ```
