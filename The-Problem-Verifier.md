@@ -2,7 +2,7 @@ The verifier enforces a few methods that need to be implemented. We give a short
 ```
 verify_semantics_of_instance(self, instance: any, instance_size: int) -> bool
 ```
-The `verifier.verify_semantics_of_instance` is the first method of the verifier that will be called by the `match.py`. It is meant to check if there are any semantic issues in the instance that make it infeasible for passing to a `solver` - it should then return `False`. Otherwise, return `True`. 
+The `verifier.verify_semantics_of_instance` is the first method of the verifier that will be called by the `match`. It is meant to check if there are any semantic issues in the instance that make it infeasible for passing to a `solver` - it should then return `False`. Otherwise, return `True`. 
 
 In the default implementation, it simply checks whether `instance` is empty and returns `False` in this case and `True` otherwise. This method can be optionally implemented, as many problems just need the default implementation.
 
