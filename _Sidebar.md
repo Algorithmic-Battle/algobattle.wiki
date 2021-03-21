@@ -4,3 +4,4 @@
   * **[The Problem Class](https://github.com/Benezivas/algobattle/wiki/The-Problem-Class)**
   * **[The Problem Parser](https://github.com/Benezivas/algobattle/wiki/The-Problem-Parser)**
   * **[The Problem Verifier](https://github.com/Benezivas/algobattle/wiki/The-Problem-Verifier)**
+  * **[Creating Solvers and Generators](https://github.com/Benezivas/algobattle/wiki/Creating-Solvers-and-Generators)**
