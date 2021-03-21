@@ -1,4 +1,4 @@
-The parser enforces a few methods that need to be implemented. We give a short overview over the expected behaviour of an implementation.
+The parser enforces a few methods that need to be implemented. We give a short overview over the expected behavior of an implementation.
 ```
 decode(self, raw_input: bytes) -> any:
 ```
