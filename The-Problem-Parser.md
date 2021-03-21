@@ -2,7 +2,7 @@ The parser enforces a few methods that need to be implemented. We give a short o
 ```
 decode(self, raw_input: bytes) -> any:
 ```
-This is the first method that will be called of the parser. The raw_input is a byte-encoded string, which contains the output of the generator or solver. The job of the `parser.decode` method is to convert the string into a format which can be further processed by the `split_into_instance_and_solution` method. For most problems, a sensible functionality for the `parser.decode` method is splitting the input string into lines at its newlines and possibly already splitting up the elements of each line into a list or tuple.
+This is the first method of the parser that will be called by the `match`. The raw_input is a byte-encoded string, which contains the output of the generator or solver. The job of the `parser.decode` method is to convert the string into a format which can be further processed by the `split_into_instance_and_solution` method. For most problems, a sensible functionality for the `parser.decode` method is splitting the input string into lines at its newlines and possibly already splitting up the elements of each line into a list or tuple.
 The goal is to preprocess the input in a way such that the `parser.split_into_instance_and_solution` can do its job without having to further preprocess the strings.
 
 An example could look like the following
