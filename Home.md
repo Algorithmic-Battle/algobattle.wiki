@@ -4,6 +4,9 @@ Use the side bar to navigate through topics such as [how to create your own prob
 
 A lot of this project is still undocumented. If you are interested in a topic, whether specific or broad, that is not yet documented, please let us know.
 
+Please note that version `4.0.0` is currently in development which will restructure and simplify the code quite significantly, in the hope 
+to make it even easier for students and yourself to use the framework. Along with it, we will overhaul and extend the documentation significantly. If you are eager to try it out already, you can check out the [4.0.0 Release Candidate](https://github.com/Benezivas/algobattle/tree/4.0.0-rc). Note that the minimum python version required to run algobattle `4.0.0` is `3.11`. The core concept remains the same.
+
 # What is the core concept of this project?
 You are looking at code that was developed for use in an academic context, primarily in higher education. This framework is supposed to let you hold a lab course without having to do the heavy lifting of implementing the core logic of it. This means that you can focus on the kinds of problems that you want your students to solve.
 
