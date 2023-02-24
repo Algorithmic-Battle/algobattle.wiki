@@ -21,7 +21,8 @@ parameters such as the smallest instance size on which the problem can be run.
 The `parser.py` implements methods that are used for cleaning up whatever
 instance or solutions the solvers and generators produce, such that the verifier
 is able to semantically check them for correctness. Lines of the input that do
-not conform to the defined format are discarded, along with a warning.
+not conform to the defined format should be handled, either by rejecting the complete
+instance or by removing them from the instance.
 
 The `verfier.py`, as already mentioned, checks the input semantically. At least
 two functions need to be implemented: One that verifies that a solution is
@@ -48,6 +49,5 @@ If you want to execute a run on your newly created problem, execute
 ```
 battle /path/to/newtask
 ```
-There are a few example tasks in the `algobattle/problems` directory of this
-repository with task descriptions, if you want a reference for creating your own
+There are a few example tasks in the [algobattle-problems](https://github.com/Benezivas/algobattle-problems) repository  with task descriptions, if you want a reference for creating your own
 tasks.
